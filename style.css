@@ -234,7 +234,21 @@ img { display: block; max-width: 100%; }
 
 .site-nav .button { margin-left: 0.4rem; }
 
+/* EU organic logo in the header, code and origin next to it (under it on phones) */
+.header-organic {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0.9rem 0 0;
+}
+.header-organic img { width: 48px; height: auto; }
+.header-organic figcaption { font-size: 0.62rem; line-height: 1.25; color: var(--ink); }
+.header-organic figcaption span { display: block; }
+
 @media (max-width: 599px) {
+  .header-organic { flex-direction: column; gap: 0.15rem; margin-right: 0.3rem; }
+  .header-organic img { width: 36px; }
+  .header-organic figcaption { font-size: 0.5rem; text-align: center; white-space: nowrap; }
   .site-nav .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 
@@ -253,7 +267,10 @@ img { display: block; max-width: 100%; }
 /* Hero */
 .hero {
   padding: 4rem 0 2.5rem; /* room under the hanging logo tag; tighter towards "Meist" */
-  background: #f6ecd9; /* warm cream band, so it stands apart from the light "Meist" band below */
+  /* warm cream band, so it stands apart from the light "Meist" band below; soft honey glow behind the text */
+  background:
+    radial-gradient(ellipse 55% 65% at 22% 50%, rgba(255, 214, 140, 0.55), rgba(255, 214, 140, 0) 70%),
+    #f6ecd9;
 }
 
 .hero .wrap {
