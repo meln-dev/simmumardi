@@ -26,8 +26,9 @@
   },
 
   "hero": {
+    "eyebrow": "Mahemesi · Muhumaa",
     "title": "Simmu-Mardi talu mesi",
-    "lead": "Maitsev mesi Muhumaa loodusest",
+    "lead": "Mesi Muhumaa loodusest",
     "orderButton": "Telli mett",
     "moreButton": "Loe lähemalt",
     "imageAlt": "Kolm Simmu-Mardi talu mahemee purki samblal metsas, taamal mesitarud"
@@ -38,13 +39,13 @@
     "title": "Päris mesi otse mesinikult",
     "intro": "[Üks lause talust ja mesindusest.]",
     "card1ImageAlt": "Mesilane korjab õietolmu kollasel võililleõiel",
-    "card1Title": "Mida pakume",
-    "card1Text": "Mesi 700 g purkides otse Simmu-Mardi talust Muhus. [Üks-kaks lauset mee kohta: nt sort, maitse, kust mesilased korjavad.]",
+    "card1Title": "Meie talu",
+    "card1Text": "Simmu-Mardi talu asub imelisel Muhu saarel, kus aeg puhkab ning mesilastel on võimalus lennata suurtel mahealadel. Meie väike talu tegeleb mahemesindusega alates 2022. aastast. Meie mesi on tuntud oma mõnusa maheda maitse ning vedela tekstuuri poolest.",
     "card2ImageAlt": "Kolm kollase-rohelise triibulist mesitaru mesilas, taustal lehtpuud",
-    "card2Title": "Kuidas töötame",
+    "card2Title": "Meie mesindamine",
     "card2Text": "[Kuidas mesi valmib: nt mesilased, vurritamine, pudeldamine.]",
     "card3ImageAlt": "Mesinik kollaste mesitarude juures lehtmetsas",
-    "card3Title": "Miks meie",
+    "card3Title": "Meie mesi",
     "card3Text": "[Mis teeb talu eriliseks: nt pere ajalugu, kvaliteet, kohalikkus.]"
   },
 
