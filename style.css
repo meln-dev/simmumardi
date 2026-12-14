@@ -432,6 +432,26 @@ img { display: block; max-width: 100%; }
 
 .product-info h2 { margin-bottom: 0.3rem; }
 
+/* Product title "Mesi" with the jar size under it; price next to it with the VAT note under it */
+.product-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1.5rem;
+  row-gap: 0.5rem;
+}
+.product-head h2 { margin-bottom: 0; }
+.product-size {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: Inter, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.product-head .product-price { display: block; margin-bottom: 0; }
+.product-head .product-price small { display: block; margin-top: 0.2rem; }
+
 .product-top {
   display: flex;
   justify-content: space-between;
