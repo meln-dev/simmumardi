@@ -1,6 +1,6 @@
 # Simmu-Mardi talu
 
-> [Üks lause: mida talu pakub ja kus see asub, nt "Pereettevõte [külas, vallas], mis kasvatab ja müüb ..."]
+> Simmu-Mardi talu on 2023. aastast mesindusega tegelev väike talu Mäla külas Muhu saarel, mis müüb oma mahemett otse mesinikult. Mesi on korjatud peamiselt paakspuu õitelt ning on maheda maitsega.
 
 ## Toode
 
