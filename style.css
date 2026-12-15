@@ -291,22 +291,6 @@ img { display: block; max-width: 100%; }
   margin-bottom: 1.5rem;
 }
 
-.price-tag {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.6rem;
-  padding: 0.5rem 1rem;
-  background: var(--sand);
-  border-radius: 999px;
-  margin-bottom: 1.5rem;
-  font-size: 0.95rem;
-}
-
-.price-tag strong {
-  font-family: 'Fraunces', serif;
-  font-size: 1.25rem;
-}
-
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -323,30 +307,7 @@ img { display: block; max-width: 100%; }
   box-shadow: 0 20px 50px -20px rgba(80, 50, 10, 0.45);
 }
 
-/* Photo placeholders (warm tones) */
-.ph {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  aspect-ratio: 4 / 3;
-  background: linear-gradient(135deg, #ecd9b3, #d8b16c);
-  color: rgba(43, 33, 24, 0.6);
-  font-size: 0.9rem;
-  text-align: center;
-  padding: 1rem;
-}
-
 /* EU organic logo: code number and origin directly underneath, on two lines (Reg. (EU) 2018/848) */
-.hero-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem 1.25rem;
-  margin-bottom: 1.5rem;
-}
-
-.hero-meta .price-tag { margin-bottom: 0; }
-
 .organic {
   display: inline-flex;
   flex-direction: column;
@@ -368,9 +329,6 @@ img { display: block; max-width: 100%; }
 }
 
 .organic figcaption span { display: block; }
-
-.organic-small img { width: 72px; }
-.organic-small figcaption { font-size: 0.62rem; }
 
 /* About cards */
 .cards {
@@ -774,8 +732,6 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: wait; }
   border-radius: 10px;
   background: var(--cream);
 }
-
-.form-status.info { padding: 0.8rem 1rem; border-radius: 8px; background: var(--sand); border: 1px solid var(--line); }
 
 .model-form { margin-top: 1.5rem; }
 
