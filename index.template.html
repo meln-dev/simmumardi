@@ -31,8 +31,12 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@graph": [
+{
   "@type": "LocalBusiness",
+  "@id": "https://www.simmumardi.ee/#talu",
   "name": "Simmu-Mardi talu",
+  "priceRange": "€",
   "url": "https://www.simmumardi.ee/",
   "logo": "https://www.simmumardi.ee/assets/img/logo-560.webp",
   "image": "https://www.simmumardi.ee/assets/img/meepurk.webp",
@@ -50,17 +54,26 @@
     "postalCode": "94750",
     "addressCountry": "EE"
   },
-  "makesOffer": {
+  "sameAs": ["https://www.facebook.com/p/Simmu-Mardi-talu-100068626570776/"]
+},
+{
+  "@type": "Product",
+  "@id": "https://www.simmumardi.ee/#mesi",
+  "name": {{js:product.title}},
+  "description": {{js:meta.description}},
+  "image": "https://www.simmumardi.ee/assets/img/meepurk.webp",
+  "brand": { "@type": "Brand", "name": "Simmu-Mardi talu" },
+  "offers": {
     "@type": "Offer",
+    "url": "https://www.simmumardi.ee/#contact",
     "price": "7.50",
     "priceCurrency": "EUR",
-    "itemOffered": {
-      "@type": "Product",
-      "name": {{js:product.title}},
-      "image": "https://www.simmumardi.ee/assets/img/meepurk.webp"
-    }
-  },
-  "sameAs": ["https://www.facebook.com/p/Simmu-Mardi-talu-100068626570776/"]
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": { "@id": "https://www.simmumardi.ee/#talu" }
+  }
+}
+  ]
 }
 </script>
 <link rel="stylesheet" href="style.css?v=15">
